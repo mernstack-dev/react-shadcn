@@ -10,7 +10,7 @@ export default function DashboardLayout() {
 
   const handleLogout = () => {
     dispatch(logout());
-    navigate("/auth/login");
+    navigate("/");
   };
 
   return (
